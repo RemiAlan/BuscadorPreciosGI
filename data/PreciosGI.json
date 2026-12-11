@@ -3300,9 +3300,9 @@
     "PRODUCTO": "AMOXICILINA 250 MG/5ML PVO. p/60ML SUSP.",
     "FRACCION": "Antibioticos",
     "MARCA": "DIMOPEN GI",
-    "UNITARIO": 34,
+    "UNITARIO": 36,
     "IVA": 0,
-    "PRECIO": 34,
+    "PRECIO": 36,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -3372,9 +3372,9 @@
     "PRODUCTO": "AMOXICILINA 500MG c/12 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "GI (bruluagsa)",
-    "UNITARIO": 39,
+    "UNITARIO": 42,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 42,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -3408,9 +3408,9 @@
     "PRODUCTO": "AMOXICILINA 500MG c/12 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 39,
+    "UNITARIO": 42,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 42,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -3432,9 +3432,9 @@
     "PRODUCTO": "AMOXICILINA 500MG/5ML PVO. p/60ML SUSP.",
     "FRACCION": "Antibioticos",
     "MARCA": "DIMOPEN GI",
-    "UNITARIO": 46,
+    "UNITARIO": 47.5,
     "IVA": 0,
-    "PRECIO": 46,
+    "PRECIO": 47.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -3468,9 +3468,9 @@
     "PRODUCTO": "AMOXICILINA 500MG/5ML PVO. p/60ML SUSP.",
     "FRACCION": "Antibioticos",
     "MARCA": "VANDIX 500",
-    "UNITARIO": 49,
+    "UNITARIO": 51,
     "IVA": 0,
-    "PRECIO": 49,
+    "PRECIO": 51,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -3561,9 +3561,9 @@
     "PRODUCTO": "AMOXICILINA, ACIDO CLAVULANICO 200/28.5 MG SUSP C/40 ML",
     "FRACCION": "Antibioticos",
     "MARCA": "CLAMOXIN 12H",
-    "UNITARIO": 37,
+    "UNITARIO": 38.5,
     "IVA": 0,
-    "PRECIO": 37,
+    "PRECIO": 38.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -4116,9 +4116,9 @@
     "PRODUCTO": "AMPICILINA 500 MG C/ 20 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "MEXAPIN",
-    "UNITARIO": 48,
+    "UNITARIO": 49.5,
     "IVA": 0,
-    "PRECIO": 48,
+    "PRECIO": 49.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -4580,9 +4580,9 @@
     "PRODUCTO": "AZITROMICINA 500MG CAPS. c/3",
     "FRACCION": "Antibioticos",
     "MARCA": "CRAZTRONIN",
-    "UNITARIO": 123.5,
+    "UNITARIO": 125,
     "IVA": 0,
-    "PRECIO": 123.5,
+    "PRECIO": 125,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -4592,9 +4592,9 @@
     "PRODUCTO": "AZITROMICINA 500MG CAPS. c/3",
     "FRACCION": "Antibioticos",
     "MARCA": "SAMITROGEN",
-    "UNITARIO": 122.5,
+    "UNITARIO": 125,
     "IVA": 0,
-    "PRECIO": 122.5,
+    "PRECIO": 125,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -4627,9 +4627,9 @@
     "PRODUCTO": "AZITROMICINA 500MG CAPS. c/3",
     "FRACCION": "Antibioticos",
     "MARCA": "CHARYN",
-    "UNITARIO": 110,
+    "UNITARIO": 125,
     "IVA": 0,
-    "PRECIO": 110,
+    "PRECIO": 125,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -4711,9 +4711,9 @@
     "PRODUCTO": "AZITROMICINA FCO C/15 ML",
     "FRACCION": "Antibioticos",
     "MARCA": "SICALAN",
-    "UNITARIO": 129.5,
+    "UNITARIO": 135.5,
     "IVA": 0,
-    "PRECIO": 129.5,
+    "PRECIO": 135.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -5191,9 +5191,9 @@
     "PRODUCTO": "BENCILPENICILINA PROCAINICA C/BENCILP CRIST 800,000 U",
     "FRACCION": "Antibioticos",
     "MARCA": "PENIPOT",
-    "UNITARIO": 29,
+    "UNITARIO": 32,
     "IVA": 0,
-    "PRECIO": 29,
+    "PRECIO": 32,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -5299,9 +5299,9 @@
     "PRODUCTO": "BENZATINA BENCILPENICILINA 1,200,000 U",
     "FRACCION": "Antibioticos",
     "MARCA": "PISA",
-    "UNITARIO": 42.5,
+    "UNITARIO": 45,
     "IVA": 0,
-    "PRECIO": 42.5,
+    "PRECIO": 45,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -7697,9 +7697,9 @@
     "PRODUCTO": "CEFALEXINA 250MG/5ML SUSP. c/100ML",
     "FRACCION": "Antibioticos",
     "MARCA": "NIXELAF-C.",
-    "UNITARIO": 79,
+    "UNITARIO": 85,
     "IVA": 0,
-    "PRECIO": 79,
+    "PRECIO": 85,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -7709,9 +7709,9 @@
     "PRODUCTO": "CEFALEXINA 250MG/5ML SUSP. c/100ML",
     "FRACCION": "Antibioticos",
     "MARCA": "CEFALVER",
-    "UNITARIO": 82,
+    "UNITARIO": 85,
     "IVA": 0,
-    "PRECIO": 82,
+    "PRECIO": 85,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -7889,9 +7889,9 @@
     "PRODUCTO": "CEFIXIMA 1 G (100MG/5ML)",
     "FRACCION": "Antibioticos",
     "MARCA": "BENEVENTOL SUSP",
-    "UNITARIO": 176.5,
+    "UNITARIO": 178,
     "IVA": 0,
-    "PRECIO": 176.5,
+    "PRECIO": 178,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -8321,9 +8321,9 @@
     "PRODUCTO": "CEFUROXIMA 250MG SUSP. FCO. C/50 ML",
     "FRACCION": "Antibioticos",
     "MARCA": "CEFAGEN",
-    "UNITARIO": 164,
+    "UNITARIO": 166,
     "IVA": 0,
-    "PRECIO": 164,
+    "PRECIO": 166,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -9185,9 +9185,9 @@
     "PRODUCTO": "CIPROFLOXACINO 500MG TABS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "KENSOFLEX",
-    "UNITARIO": 83,
+    "UNITARIO": 79,
     "IVA": 0,
-    "PRECIO": 83,
+    "PRECIO": 79,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -13321,9 +13321,9 @@
     "PRODUCTO": "DICLOXACILINA 250 SUSPENCION 60ML",
     "FRACCION": "Antibioticos",
     "MARCA": "BUTIMAXIL",
-    "UNITARIO": 39,
+    "UNITARIO": 48,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 48,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -13345,9 +13345,9 @@
     "PRODUCTO": "DICLOXACILINA 250 SUSPENCION 60ML",
     "FRACCION": "Antibioticos",
     "MARCA": "AMIFAR",
-    "UNITARIO": 33,
+    "UNITARIO": 46.5,
     "IVA": 0,
-    "PRECIO": 33,
+    "PRECIO": 46.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -13429,9 +13429,9 @@
     "PRODUCTO": "DICLOXACILINA 500 MG C/20 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "BUTIMAXIL",
-    "UNITARIO": 77,
+    "UNITARIO": 79,
     "IVA": 0,
-    "PRECIO": 77,
+    "PRECIO": 79,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -13978,9 +13978,9 @@
     "PRODUCTO": "DOXICICLINA 100MG CAPS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "KENCICLEN",
-    "UNITARIO": 39,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -14002,9 +14002,9 @@
     "PRODUCTO": "DOXICICLINA 100MG CAPS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "ROXIDOLIN",
-    "UNITARIO": 38.5,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 38.5,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -21447,9 +21447,9 @@
     "PRODUCTO": "LEVOFLOXACINO 500 MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "COLLINS",
-    "UNITARIO": 161,
+    "UNITARIO": 163,
     "IVA": 0,
-    "PRECIO": 161,
+    "PRECIO": 163,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -21471,9 +21471,9 @@
     "PRODUCTO": "LEVOFLOXACINO 500 MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "CINA",
-    "UNITARIO": 161,
+    "UNITARIO": 162,
     "IVA": 0,
-    "PRECIO": 161,
+    "PRECIO": 162,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -21495,9 +21495,9 @@
     "PRODUCTO": "LEVOFLOXACINO 750MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "CINA 750",
-    "UNITARIO": 220.5,
+    "UNITARIO": 226,
     "IVA": 0,
-    "PRECIO": 220.5,
+    "PRECIO": 226,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -21507,9 +21507,9 @@
     "PRODUCTO": "LEVOFLOXACINO 750MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "UNIQUIN",
-    "UNITARIO": 241,
+    "UNITARIO": 242,
     "IVA": 0,
-    "PRECIO": 241,
+    "PRECIO": 242,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -21949,9 +21949,9 @@
     "PRODUCTO": "LINCOMICINA 600 MG/1 ML C/6 AMPOLLETAS SOL INY AD",
     "FRACCION": "Antibioticos",
     "MARCA": "LISONIN",
-    "UNITARIO": 83,
+    "UNITARIO": 92.5,
     "IVA": 0,
-    "PRECIO": 83,
+    "PRECIO": 92.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -28212,9 +28212,9 @@
     "PRODUCTO": "NITROFURANTOINA 100MG TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "SURONIT",
-    "UNITARIO": 53.5,
+    "UNITARIO": 55,
     "IVA": 0,
-    "PRECIO": 53.5,
+    "PRECIO": 55,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -28236,9 +28236,9 @@
     "PRODUCTO": "NITROFURANTOINA 100MG C/40 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "MACROFURIN",
-    "UNITARIO": 82.5,
+    "UNITARIO": 90,
     "IVA": 0,
-    "PRECIO": 82.5,
+    "PRECIO": 90,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -36554,9 +36554,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL 160/800MG TABS. c/14",
     "FRACCION": "Antibioticos",
     "MARCA": "BACTIVER",
-    "UNITARIO": 46,
+    "UNITARIO": 48,
     "IVA": 0,
-    "PRECIO": 46,
+    "PRECIO": 48,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -36612,9 +36612,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL 160/800MG TABS. c/14",
     "FRACCION": "Antibioticos",
     "MARCA": "SOLTRIM-F (bruluart)",
-    "UNITARIO": 39,
+    "UNITARIO": 41,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 41,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -36648,9 +36648,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL 80/400MG TABS. c/20",
     "FRACCION": "Antibioticos",
     "MARCA": "SOLTRIM",
-    "UNITARIO": 23.5,
+    "UNITARIO": 25.5,
     "IVA": 0,
-    "PRECIO": 23.5,
+    "PRECIO": 25.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -36730,9 +36730,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL SUSP c/120ML",
     "FRACCION": "Antibioticos",
     "MARCA": "SOLTRIM 1",
-    "UNITARIO": 35,
+    "UNITARIO": 38,
     "IVA": 0,
-    "PRECIO": 35,
+    "PRECIO": 38,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -38773,9 +38773,9 @@
     "PRODUCTO": "CEFIXIMA 400 MG C/6 CAPS",
     "FRACCION": "Antibioticos",
     "MARCA": "BENEVENTOL",
-    "UNITARIO": 275,
+    "UNITARIO": 280,
     "IVA": 0,
-    "PRECIO": 275,
+    "PRECIO": 280,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -38893,9 +38893,9 @@
     "PRODUCTO": "DICLOXACILINA 500 MG C/20 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "AMIFARIN",
-    "UNITARIO": 75,
+    "UNITARIO": 80,
     "IVA": 0,
-    "PRECIO": 75,
+    "PRECIO": 80,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -38917,9 +38917,9 @@
     "PRODUCTO": "DOXICICLINA 100MG CAPS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "GI",
-    "UNITARIO": 33.5,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 33.5,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -39145,9 +39145,9 @@
     "PRODUCTO": "LEVOFLOXACINO 750MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "gi",
-    "UNITARIO": 217,
+    "UNITARIO": 246,
     "IVA": 0,
-    "PRECIO": 217,
+    "PRECIO": 246,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -39649,9 +39649,9 @@
     "PRODUCTO": "BENZATINA BENCILPENICILINA 1,200,000 U",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 38,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 38,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -40957,9 +40957,9 @@
     "PRODUCTO": "CEFALEXINA 500MG TABS. c/20",
     "FRACCION": "Antibioticos",
     "MARCA": "CEFALVER",
-    "UNITARIO": 94.5,
+    "UNITARIO": 95,
     "IVA": 0,
-    "PRECIO": 94.5,
+    "PRECIO": 95,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -43392,9 +43392,9 @@
     "PRODUCTO": "BENZATINA BENCILPENICILINA COMPUESTA 1,200,000 U",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 32.5,
+    "UNITARIO": 33.5,
     "IVA": 0,
-    "PRECIO": 32.5,
+    "PRECIO": 33.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -43764,9 +43764,9 @@
     "PRODUCTO": "SAL DE UVAS PICOT C/10 SOBRES",
     "FRACCION": "OTC",
     "MARCA": "SAL DE UVAS",
-    "UNITARIO": 49,
+    "UNITARIO": 50,
     "IVA": 0,
-    "PRECIO": 49,
+    "PRECIO": 50,
     "ANTIBIOTICO": "No"
   },
   {
@@ -43956,9 +43956,9 @@
     "PRODUCTO": "AMOXICILINA, ACIDO CLAVULANICO 200/28.5 MG SUSP C/40 ML",
     "FRACCION": "Antibioticos",
     "MARCA": "VALCLAN",
-    "UNITARIO": 40,
+    "UNITARIO": 38.5,
     "IVA": 0,
-    "PRECIO": 40,
+    "PRECIO": 38.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -44460,9 +44460,9 @@
     "PRODUCTO": "AMOXICILINA, ACIDO CLAVULANICO 200/28.5 MG SUSP C/40 ML",
     "FRACCION": "Antibioticos",
     "MARCA": "GI AMSA",
-    "UNITARIO": 39,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -45403,9 +45403,9 @@
     "PRODUCTO": "AMOXICILINA 500MG c/12 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "GI",
-    "UNITARIO": 39,
+    "UNITARIO": 42,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 42,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -46926,9 +46926,9 @@
     "PRODUCTO": "LEVOFLOXACINO 500 MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "PROXSAFLO",
-    "UNITARIO": 159.5,
+    "UNITARIO": 161,
     "IVA": 0,
-    "PRECIO": 159.5,
+    "PRECIO": 161,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -47717,9 +47717,9 @@
     "PRODUCTO": "LINCOMICINA 600 MG/1 ML C/6 AMPOLLETAS SOL INY AD",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 95.5,
+    "UNITARIO": 98.5,
     "IVA": 0,
-    "PRECIO": 95.5,
+    "PRECIO": 98.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -50273,9 +50273,9 @@
     "PRODUCTO": "LARITOL G GRN C/6 SOB 10 GR",
     "FRACCION": "OTC",
     "MARCA": "LARITOL G",
-    "UNITARIO": 70,
+    "UNITARIO": 72,
     "IVA": 0,
-    "PRECIO": 70,
+    "PRECIO": 72,
     "ANTIBIOTICO": "No"
   },
   {
@@ -52349,9 +52349,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL 80/400MG TABS. c/20",
     "FRACCION": "Antibioticos",
     "MARCA": "SULFAWAL",
-    "UNITARIO": 23.5,
+    "UNITARIO": 25,
     "IVA": 0,
-    "PRECIO": 23.5,
+    "PRECIO": 25,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -54425,9 +54425,9 @@
     "PRODUCTO": "CEFALEXINA 500MG TABS. c/20",
     "FRACCION": "Antibioticos",
     "MARCA": "GI MAVER",
-    "UNITARIO": 95.5,
+    "UNITARIO": 96.5,
     "IVA": 0,
-    "PRECIO": 95.5,
+    "PRECIO": 96.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -54797,9 +54797,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL SUSP c/120ML",
     "FRACCION": "Antibioticos",
     "MARCA": "BACTIVER",
-    "UNITARIO": 34,
+    "UNITARIO": 38,
     "IVA": 0,
-    "PRECIO": 34,
+    "PRECIO": 38,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -55253,9 +55253,9 @@
     "PRODUCTO": "TRIMETOPRIM/SULFAMETOXAZOL 80/400MG TABS. c/20",
     "FRACCION": "Antibioticos",
     "MARCA": "BACTIVER",
-    "UNITARIO": 25,
+    "UNITARIO": 27,
     "IVA": 0,
-    "PRECIO": 25,
+    "PRECIO": 27,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -57361,9 +57361,9 @@
     "PRODUCTO": "LEVOFLOXACINO 500 MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "SIBOFIX",
-    "UNITARIO": 78,
+    "UNITARIO": 161,
     "IVA": 0,
-    "PRECIO": 78,
+    "PRECIO": 161,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -62880,9 +62880,9 @@
     "PRODUCTO": "AMOXICILINA 500MG/5ML PVO. p/60ML SUSP.",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 41,
+    "UNITARIO": 47,
     "IVA": 0,
-    "PRECIO": 41,
+    "PRECIO": 47,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -64067,9 +64067,9 @@
     "PRODUCTO": "DESENFRIOLITO PLUS TAB C/24 1/2.5/80 MG",
     "FRACCION": "OTC",
     "MARCA": "BAYER",
-    "UNITARIO": 77,
+    "UNITARIO": 78,
     "IVA": 0,
-    "PRECIO": 77,
+    "PRECIO": 78,
     "ANTIBIOTICO": "No"
   },
   {
@@ -65627,9 +65627,9 @@
     "PRODUCTO": "CEFIXIMA 400 MG C/6 CAPS",
     "FRACCION": "Antibioticos",
     "MARCA": "AMIXBRU CAP",
-    "UNITARIO": 260,
+    "UNITARIO": 280,
     "IVA": 0,
-    "PRECIO": 260,
+    "PRECIO": 280,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -66863,9 +66863,9 @@
     "PRODUCTO": "SYNCOL C/24 COMPRIMIDOS",
     "FRACCION": "OTC",
     "MARCA": "SYNCOL",
-    "UNITARIO": 166,
+    "UNITARIO": 167,
     "IVA": 0,
-    "PRECIO": 166,
+    "PRECIO": 167,
     "ANTIBIOTICO": "No"
   },
   {
@@ -75813,9 +75813,9 @@
     "PRODUCTO": "CEFALEXINA 250MG/5ML SUSP. c/100ML",
     "FRACCION": "Antibioticos",
     "MARCA": "MAVER",
-    "UNITARIO": 76,
+    "UNITARIO": 85,
     "IVA": 0,
-    "PRECIO": 76,
+    "PRECIO": 85,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -75933,9 +75933,9 @@
     "PRODUCTO": "AMOXICILINA 250 MG/5ML PVO. p/60ML SUSP.",
     "FRACCION": "Antibioticos",
     "MARCA": "VANDIX",
-    "UNITARIO": 35,
+    "UNITARIO": 36,
     "IVA": 0,
-    "PRECIO": 35,
+    "PRECIO": 36,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -76749,9 +76749,9 @@
     "PRODUCTO": "BENCILPENICILINA PROCAINICA C/BENCILP CRIST 800,000 U",
     "FRACCION": "Antibioticos",
     "MARCA": "PENISODINA",
-    "UNITARIO": 28,
+    "UNITARIO": 32,
     "IVA": 0,
-    "PRECIO": 28,
+    "PRECIO": 32,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -79269,9 +79269,9 @@
     "PRODUCTO": "DICLOXACILINA 500 MG C/12 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "DICLEOPHEN",
-    "UNITARIO": 51,
+    "UNITARIO": 49,
     "IVA": 0,
-    "PRECIO": 51,
+    "PRECIO": 49,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -80901,9 +80901,9 @@
     "PRODUCTO": "SYNCOL MAX COM C/12 650/60/15 MG",
     "FRACCION": "OTC",
     "MARCA": "SANFER",
-    "UNITARIO": 129,
+    "UNITARIO": 130,
     "IVA": 0,
-    "PRECIO": 129,
+    "PRECIO": 130,
     "ANTIBIOTICO": "No"
   },
   {
@@ -83337,9 +83337,9 @@
     "PRODUCTO": "LEVOFLOXACINO 500 MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "NEOLPHARMA",
-    "UNITARIO": 135,
+    "UNITARIO": 161,
     "IVA": 0,
-    "PRECIO": 135,
+    "PRECIO": 161,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -83397,9 +83397,9 @@
     "PRODUCTO": "CEFALEXINA 500MG TABS. c/20",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 88.5,
+    "UNITARIO": 95,
     "IVA": 0,
-    "PRECIO": 88.5,
+    "PRECIO": 95,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -84045,9 +84045,9 @@
     "PRODUCTO": "INHA-RUB UNGUENTO TARRO C/20 G",
     "FRACCION": "OTC",
     "MARCA": "INHA-RUB",
-    "UNITARIO": 25.93,
-    "IVA": 2.07,
-    "PRECIO": 28,
+    "UNITARIO": 26.85,
+    "IVA": 2.15,
+    "PRECIO": 29,
     "ANTIBIOTICO": "No"
   },
   {
@@ -89444,9 +89444,9 @@
     "PRODUCTO": "LEVOFLOXACINO 750MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "NEOLPHARMA",
-    "UNITARIO": 170,
+    "UNITARIO": 240,
     "IVA": 0,
-    "PRECIO": 170,
+    "PRECIO": 240,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -91026,9 +91026,9 @@
     "PRODUCTO": "DOXICICLINA 100MG CAPS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "ALPHARMA",
-    "UNITARIO": 36,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 36,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -91122,9 +91122,9 @@
     "PRODUCTO": "AZITROMICINA 500MG CAPS. c/3",
     "FRACCION": "Antibioticos",
     "MARCA": "AZIPHAR",
-    "UNITARIO": 110,
+    "UNITARIO": 125,
     "IVA": 0,
-    "PRECIO": 110,
+    "PRECIO": 125,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -92682,9 +92682,9 @@
     "PRODUCTO": "DICLOXACILINA 500 MG C/20 CAPSULAS",
     "FRACCION": "Antibioticos",
     "MARCA": "DIXEN",
-    "UNITARIO": 63,
+    "UNITARIO": 79,
     "IVA": 0,
-    "PRECIO": 63,
+    "PRECIO": 79,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -92898,9 +92898,9 @@
     "PRODUCTO": "CEFALEXINA 250MG/5ML SUSP. c/100ML",
     "FRACCION": "Antibioticos",
     "MARCA": "AMSA",
-    "UNITARIO": 83.5,
+    "UNITARIO": 85,
     "IVA": 0,
-    "PRECIO": 83.5,
+    "PRECIO": 85,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -93402,9 +93402,9 @@
     "PRODUCTO": "DOXICICLINA 100MG CAPS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "BIOXIMICINA",
-    "UNITARIO": 39,
+    "UNITARIO": 40,
     "IVA": 0,
-    "PRECIO": 39,
+    "PRECIO": 40,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -94518,9 +94518,9 @@
     "PRODUCTO": "LEVOFLOXACINO 750MG C/7 TABS",
     "FRACCION": "Antibioticos",
     "MARCA": "LEFAREX",
-    "UNITARIO": 217,
+    "UNITARIO": 244.5,
     "IVA": 0,
-    "PRECIO": 217,
+    "PRECIO": 244.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -95490,9 +95490,9 @@
     "PRODUCTO": "CIPROFLOXACINO 500MG TABS. c/10",
     "FRACCION": "Antibioticos",
     "MARCA": "BRUBIOL",
-    "UNITARIO": 65.5,
+    "UNITARIO": 66.5,
     "IVA": 0,
-    "PRECIO": 65.5,
+    "PRECIO": 66.5,
     "ANTIBIOTICO": "Si"
   },
   {
@@ -96006,9 +96006,9 @@
     "PRODUCTO": "INHA-RUB SPRAY C/30 ML",
     "FRACCION": "OTC",
     "MARCA": "INHA-RUB",
-    "UNITARIO": 29.63,
-    "IVA": 2.37,
-    "PRECIO": 32,
+    "UNITARIO": 31.02,
+    "IVA": 2.48,
+    "PRECIO": 33.5,
     "ANTIBIOTICO": "No"
   },
   {
@@ -98096,6 +98096,30 @@
     "UNITARIO": 154,
     "IVA": 0,
     "PRECIO": 154,
+    "ANTIBIOTICO": "No"
+  },
+  {
+    "ID": 8225,
+    "CLAVE": 2854,
+    "CODIGO": 7401105410108,
+    "PRODUCTO": "BROMURO IPRATROPIO AEROSOL 20MCG C/200 DOSIS",
+    "FRACCION": "Sutancias A-Z fraccion IV",
+    "MARCA": "A-TROFINSA",
+    "UNITARIO": 189,
+    "IVA": 0,
+    "PRECIO": 189,
+    "ANTIBIOTICO": "No"
+  },
+  {
+    "ID": 8226,
+    "CLAVE": 2387,
+    "CODIGO": 7501349015012,
+    "PRODUCTO": "OSELTAMIVIR 75 MG C/10 CAPS",
+    "FRACCION": "Sutancias A-Z fraccion IV",
+    "MARCA": "AMSA",
+    "UNITARIO": 299,
+    "IVA": 0,
+    "PRECIO": 299,
     "ANTIBIOTICO": "No"
   },
   {
